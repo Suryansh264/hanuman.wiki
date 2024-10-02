@@ -1,1 +1,1 @@
-Welcome to the hanuman wiki![My Photo](Suryansh.jpg)
+Welcome to the hanuman wiki!![My image](Suryansh.jpg)
